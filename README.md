@@ -86,3 +86,7 @@ python -u bridge.py
 ## 安全
 
 `bot.json`、`.env`、`messages.db`、`*.log`、`sessions.json`、`backup/`、`video_cache/`、`workspace/style/` 是运行数据或敏感文件，不应提交。`.gitignore` 已默认排除这些路径；示例配置不含真实的 QQ 号或密钥。
+
+## 开发
+
+本项目主要使用 DeepSeek Harness（DSH）完成开发与维护。
