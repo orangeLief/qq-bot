@@ -86,3 +86,12 @@ python -u bridge.py
 ## 安全
 
 `bot.json`、`.env`、`messages.db`、`*.log`、`sessions.json`、`usage.json`、`backup/`、`video_cache/`、`workspace/style/` 都不要提交。仓库里的 `.gitignore` 已默认排除它们；`bot.example.json` 里也没有真实的 QQ 号和密钥。
+
+## 在其他电脑上用 DSH 继续维护
+
+这个仓库同时充当开发交接记录：
+
+- `AGENTS.md`：给接手的 DSH 看的开发说明
+- `HANDOFF.md`：当前运行状态、最近改动、已知问题和部署检查清单
+
+在家里克隆仓库后，让 DSH 先读这两个文件即可接手；改完 push 回 `main`。原始 DSH 聊天记录和服务器密钥不在仓库里。
